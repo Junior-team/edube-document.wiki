@@ -8,6 +8,8 @@
 
 - [📁 Directory Structure]()
 
+- [📑 Feature List](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%91-Feature-List)
+
 - [📦 DataBase]()
 
 </details>
