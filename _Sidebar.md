@@ -24,7 +24,7 @@
 
 - [Team Rule](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%95-Team-Rule)
 
-- [GitHub Rule]()
+- [GitHub Rule](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%98%BAGithub-Rule)
 
 - [Commit Convention](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%E2%9C%8B-Commit-Convention)
 
