@@ -26,6 +26,6 @@
 
 - [GitHub Rule]()
 
-- [Commit Convention]()
+- [Commit Convention](https://github.com/boostcamp-2020/Project09-A-Uber.wiki.git)
 
 - [Coding Convention]()
