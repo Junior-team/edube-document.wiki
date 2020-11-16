@@ -22,7 +22,7 @@
 
 ### 📚 Ground Rule
 
-- [Team Rule]()
+- [Team Rule](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%95-Team-Rule)
 
 - [GitHub Rule]()
 
