@@ -27,6 +27,10 @@
 
 </details>
 
+<details><summary> 멘토님과의 두근두근 미팅</summary>
+
+</details>
+
 ### 📚 Ground Rule
 
 - [Team Rule](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%95-Team-Rule)
