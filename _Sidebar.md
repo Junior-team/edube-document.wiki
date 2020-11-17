@@ -21,6 +21,7 @@
 <details><summary> Daily Scrum</summary>
 
 - [201116-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201116-scrum)
+- [201117-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201117-scrum)
 
 </details>
 
