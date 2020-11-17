@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
+### [🏠 Home]()
 
 ### 📆 Planning
 
