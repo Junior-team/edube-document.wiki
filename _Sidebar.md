@@ -6,6 +6,8 @@
 
 - [📕 API Document]()
 
+- [📱 Prototype](https://www.figma.com/proto/OEeQ7HlivgkE5jnzQ6obtu/%EC%9D%B4%ED%82%A4%ED%83%80?node-id=1%3A2&scaling=scale-down)
+
 - [📔 Skill Spec](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Skill-Spec)
 
 - [📁 Directory Structure]()
