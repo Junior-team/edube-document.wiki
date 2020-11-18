@@ -2,7 +2,7 @@
 
 ### 📆 Planning
 
-- [📰 Team Develop Schedule]()
+- [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1pfcIS6wGO8Kft20cD9c0Z9SHDwTE0-QXbkVGVtAeVes/edit?ts=5fb4da99#gid=0)
 
 - [📕 API Document](https://www.notion.so/f6e288ac74dc4ab19709c10e5951e4e7)
 
