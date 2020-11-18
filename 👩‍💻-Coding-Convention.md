@@ -42,11 +42,9 @@ import util from './util'
 ```javascript
 module.exports = {
   parser: '@typescript-eslint/parser',
-  plugins: ['@typescript-eslint', 'react-hooks'],
+  plugins: ['@typescript-eslint'],
   extends: [
     'airbnb-base',
-    'plugin:react/recommended',
-    'plugin:jsx-a11y/recommended',
     'plugin:import/errors',
     'plugin:import/warnings',
     'plugin:prettier/recommended',
@@ -62,9 +60,20 @@ module.exports = {
       node: {
         extensions: ['.js', '.jsx', '.ts', '.tsx'],
       },
+      alias: {
+        map: [
+          ['@api', './src/api'],
+          ['@auth', './src/auth'],
+          ['@config', './src/config'],
+          ['@models', './src/models'],
+          ['@util', './src/util/*'],
+          ['@', './src'],
+        ],
+      },
     },
   },
 };
+
 ```
 
 #### prettier
@@ -85,28 +94,36 @@ module.exports = {
 #### tsconfig
 ```json
 {
-    "compilerOptions": {
-      "target": "es6",
-      "lib": ["es2015", "es2016", "es2017", "es2018", "es2019", "es2020"],
-      "outDir": "./build",
-  
-      // sourceMap
-      "sourceMap": true,
-  
-      // module
-      "module": "commonjs",
-      "moduleResolution": "node",
-      "esModuleInterop": true,
-  
-      // lint
-      "strict": true,
-      "allowUnreachableCode": false,
-      "allowUnusedLabels": false,
-      "noFallthroughCasesInSwitch": true,
-  
-      // more spec
-      "experimentalDecorators": true,
-      "emitDecoratorMetadata": true,
+  "compilerOptions": {
+    "target": "es6",
+    "lib": ["es2015", "es2016", "es2017", "es2018", "es2019", "es2020"],
+
+    // sourceMap
+    "sourceMap": true,
+
+    // module
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+
+    // lint
+    "strict": true,
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "noFallthroughCasesInSwitch": true,
+
+    // more spec
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "baseUrl": ".",
+    "paths": {
+      "@api/*": ["src/api/*"],
+      "@auth/*": ["src/auth/*"],
+      "@config/*": ["src/config/*"],
+      "@models/*": ["src/models/*"],
+      "@util/*": ["src/util/*"],
+      "@/*": ["src/*"]
     }
   }
+}
 ```
