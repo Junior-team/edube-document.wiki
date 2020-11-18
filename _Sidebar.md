@@ -4,7 +4,7 @@
 
 - [📰 Team Develop Schedule]()
 
-- [📕 API Document]()
+- [📕 API Document](https://www.notion.so/f6e288ac74dc4ab19709c10e5951e4e7)
 
 - [📱 Prototype](https://www.figma.com/proto/OEeQ7HlivgkE5jnzQ6obtu/%EC%9D%B4%ED%82%A4%ED%83%80?node-id=1%3A2&scaling=scale-down)
 
