@@ -55,6 +55,7 @@ module.exports = {
   rules: {
     'linebreak-style': 0,
     'import/prefer-default-export': 0,
+    'prettier/prettier': 0,
   },
   settings: {
     'import/resolver': {
