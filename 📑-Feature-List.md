@@ -7,14 +7,14 @@
     - 일반 사용자 및 드라이버로 구분해 회원가입
 
 - 드라이버 매칭
-    - google-map, service-worker 사용
+    - google-map, gql-subscription 사용
     - 사용자가 탑승지, 목적지 입력 후 드라이버 매칭
     - 탑승지와 가까이 위치한 드라이버에게 오더 전송
     - 드라이버는 오더를 보고 운행 여부 결정
     - 매칭 완료시 사용자에게 알림
 
 - 드라이버의 실시간 위치정보 공유
-    - google-map + service-worker 사용
+    - google-map + gql-subscription 사용
     - 드라이버가 탑승지로 이동하는 동한 지도에 이동 과정 표시
     - 드라이버가 탑승지와 가까워 졌을 때 사용자에게 알림
     
