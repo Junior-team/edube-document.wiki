@@ -25,6 +25,7 @@
 - [201116-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201116-scrum)
 - [201117-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201117-scrum)
 - [201118-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-scrum)
+- [201119-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201119-scrum)
 
 </details>
 
