@@ -26,8 +26,114 @@
 - Testing Tool: jest, msw, cypress(option)
     - 선정 이유: 
 
-#### deploy
+## detail
 
-- Docker
-- Jenkins
-- NginX
+### 공통
+- Testing tool
+    - jest
+    - cypress
+
+- eslint, prettier
+    - eslint
+        - code 컨벤션 및 규칙 설정
+    - prettier
+        - code 컨벤션 및 스타일 설정
+
+### 프론트엔드
+
+- react (CRA-typescript)
+    - react-route-dom
+        
+- styled-components
+    - javascript 파일 내에서 스타일을 관리할 수 있도록 해주는 라이브러리 (CSS-in-JS)
+    - CSS에 props를 적용시킬 수 있다는 장점
+    - CSS를 컴포넌트화 할 수 있어 대규모 애플리케이션에서 CSS가 복잡해지는 문제를 효과적으로 해결
+
+- apollo-client
+    - apollo-server와 query, mutation, subscription을 주고받기 위한 라이브러리
+
+- Redux
+    - 리엑트 컴포넌트에서 사용되는 상태를 전역으로 관리하기위한 라이브러리
+    
+- Google Map
+    - google maps places api (Place Search)
+        - 장소 검색 (위도경도로 변환)
+    - google maps places api (Place Autocomplete)
+        - 검색 자동 완성
+    - google-maps-react
+        - 리액트에서 구글 지도를 사용할 수 있도록 도와주는 모듈
+        - 지도 표시, 마커
+    - naver-direction-api 5
+        - 경로 계산, 경유지, 택시요금
+
+- Antd Mobile
+    - UI Components 개발을 빠르게 도와줄 수 있는 UI 프레임워크
+
+- testing tool
+    - msw
+        - 사용할 서버를 mocking해서 가상의 서버를 만들어해서 가상의 서버를 만들기 위한 라이브러리
+
+
+### 백엔드
+
+- express & middlewares
+    - express
+        -  nodejs web framework
+        -  NodeJS를 사용하여 쉽게 서버를 구성할 수 있게 만든 클래스와 라이브러리의 집합체
+    - compression
+        - express 압축 미들웨어
+        - 미들웨어를 통과하는 모든 요청에 대해 gzip압축을 사용해 응답의 크기를 줄일 수 있음
+    - hpp
+        - express 보안 모듈
+    - morgan
+        - 로그 관리를 위한 미들웨어
+        - 환경에 따라서 다른 설정으로 로그 관리를 커스텀 할 수 있음
+    - helmet
+        - express 보안 모듈
+        - HTTP 헤더를 설정하여 Express 앱을 보호하는데 도움을 준다
+        -  서버와 클라이언트간의 중요한 정보가 실수로 전달되지 않도록 HTTP header를 자동으로 설정해준다 (콘텐츠 보안 정책, XSS 필터링, HTTP 엄격한 전송 보안 등)
+    - dotenv
+        - 환경 변수 설정 라이브러리
+        - 전역으로 필요한 변수들, 외부에 공개하지 말아야할 민감한 정보들을 관리하기위해 사용
+    - cors
+        - cors 설정 라이브러리
+        - 현재 도메인과 다른 도메인에 리소스를 요청하기위해 사용
+
+- apollo-server
+    - apollo-server-express
+        - apollo-server와 express를 연결해주는 모듈
+    - graphql-subscriptions
+        - graphql의 subscription을 사용하기 위한 모듈
+    - graphql
+        - graphql 모듈
+    - graphql-tools
+        - graphql 개발 환경 설정 툴 모듈
+        - graphql type, resolvers 등의 분기 처리에 사용
+
+- auth
+    - jwt
+        - 인증에 사용하는 토큰
+        - refresh token, access token으로 나눠서 관리
+    - passport
+        - Node.js에서 다양한 전략을 통해 Authentication을 적용시키기 위해 사용
+        - 다양한 전략을 통해 각각 다른 방법으로 인증을 수행할 수 있음
+
+- mongoose
+    - MongoDB ODM
+    
+- typescript
+    - ts-node
+        - typescript를 node에서 실행시켜주는 모듈
+    - tsconfig-paths
+        - typescript 절대경로 추가 모듈
+
+- @graphql-codegen
+    - graphql에서 사용하는 스키마와 리졸버에 대한 타입을 생성해주는 제너레이터 툴
+
+- nodemon
+    - 프로젝트 폴더의 파일들을 모니터링, 파일이 수정될경우 자동으로 서버를 재시작해주는 라이브러리
+
+
+### 배포
+- NCP
+   - Boostcamp 후원사로 NCP에서 제공한 크레딧을 사용해 서버 구축
