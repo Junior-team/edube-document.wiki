@@ -38,6 +38,8 @@
 
 <details><summary> 기술관련 내용 논의 </summary>
 
+- [JWT Token이란](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/JWT-Token-%EC%9D%B8%EC%A6%9D-%EC%A0%95%EB%A6%AC)
+
 </details>
 
 <details><summary> 멘토님과의 두근두근 미팅</summary>
