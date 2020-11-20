@@ -34,6 +34,10 @@
 
 </details>
 
+<details><summary> 기술관련 내용 논의 </summary>
+
+</details>
+
 <details><summary> 멘토님과의 두근두근 미팅</summary>
 
 - [201118-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-meeting)
