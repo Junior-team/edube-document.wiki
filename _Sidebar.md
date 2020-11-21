@@ -39,6 +39,7 @@
 <details><summary> 기술관련 내용 논의 </summary>
 
 - [JWT Token이란](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/JWT-Token-%EC%9D%B8%EC%A6%9D-%EC%A0%95%EB%A6%AC)
+- [GraphQL 이란?](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/GraphQL-%EC%9D%B4%EB%9E%80%3F)
 
 </details>
 
