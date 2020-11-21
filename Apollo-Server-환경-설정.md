@@ -288,3 +288,7 @@ npm run types
 ```
 
 성공적으로 타입이 생성되는 것을 볼 수 있다.
+
+**참고자료**
+
+[https://chanyeong.com/blog/post/36](https://chanyeong.com/blog/post/37)
