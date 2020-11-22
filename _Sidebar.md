@@ -41,6 +41,7 @@
 - [JWT Token이란](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/JWT-Token-%EC%9D%B8%EC%A6%9D-%EC%A0%95%EB%A6%AC)
 - [GraphQL 이란?](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/GraphQL-%EC%9D%B4%EB%9E%80%3F)
 - [Apollo Server 환경 설정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Apollo-Server-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
+- [PR 머지시 리뷰 필수 설정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/PR-%EB%A8%B8%EC%A7%80%EC%8B%9C-%EB%A6%AC%EB%B7%B0-%ED%95%84%EC%88%98-%EC%84%A4%EC%A0%95)
 
 </details>
 
