@@ -8,22 +8,10 @@
 ### 2) 혼자 한 일 :penguin:  
 
 `김종은`
-```
-Fact : 한 일, 일어난 일
-Feeling : 느낀 점, 감정
-Finding : 교훈이나 배운 점
-Future : 앞으로 어떻게?
-Feedback : 팀원들이 해주는 말
-```
+- ''
 
 `김학준`
-```
-Fact : 한 일, 일어난 일
-Feeling : 느낀 점, 감정
-Finding : 교훈이나 배운 점
-Future : 앞으로 어떻게?
-Feedback : 팀원들이 해주는 말
-```
+- ''
 
 `오지훈`
 - ''
