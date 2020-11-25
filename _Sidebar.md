@@ -52,7 +52,7 @@
 <details><summary> 멘토님과의 두근두근 미팅</summary>
 
 - [201118-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-meeting)
-
+- [201125-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/2020-11-25)
 </details>
 
 ### 📚 Ground Rule
