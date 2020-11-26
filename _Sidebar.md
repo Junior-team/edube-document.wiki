@@ -30,6 +30,7 @@
 - [201123-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201123-scrum)
 - [201124-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201124-scrum)
 - [201125-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201125-scrum)
+- [201126-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201126-scrum)
 </details>
 
 <details><summary> 주차별 회고 </summary>
