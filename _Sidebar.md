@@ -65,6 +65,7 @@
 
 - [201118-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-meeting)
 - [201125-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201125-meeting)
+- [201202-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201202-metting)
 </details>
 
 ### 📚 Ground Rule
