@@ -15,7 +15,7 @@
 #### front-end
                                             
 - React Framework : CRA(Create React App)
-    - 선정 이유: 초기에 웹팩을 직접 설정해 하나하나 구성하는 것과 nextjs, cra 셋 중에 고민했는데 데드라인이 있는 과제이니 만큼 빠르게 구성할 수 있는 cra, next 중에 고민하게 되었다. 그 중 ssr을 사용할 경우 추가적인 설정(css-in-js, apollo 등)이 필요하기 때문에 cra를 사용하는게 나을 것 같다고 판담함
+    - 선정 이유: 초기에 웹팩을 직접 설정해 하나하나 구성하는 것과 nextjs, cra 셋 중에 고민했는데 데드라인이 있는 과제이니 만큼 빠르게 구성할 수 있는 cra, next 중에 고민하게 되었다. 그 중 ssr을 사용할 경우 추가적인 설정(css-in-js, apollo 등)이 필요하기 때문에 cra를 사용하는게 나을 것 같다고 판단함
 - State Management Library: Redux
     - 선정 이유: redux와 recoil중 고민했는데 flux패턴을 이해하는 것과 가장 많이 사용하는 상태관리 라이브러리부터 사용해보는게 좋다고 판단함 
 - Map : Google Map
