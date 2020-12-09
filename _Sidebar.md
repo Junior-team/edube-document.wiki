@@ -74,6 +74,8 @@
 - [201202-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201202-team-meeting)
 - [201203-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201203-team-meeting)
 - [201207-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201207-team-meeting)
+- [201209-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201209-team-meeting)
+
 </details>
 
 ### 📚 Ground Rule
