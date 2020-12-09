@@ -37,6 +37,9 @@
 - [201202-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201202-scrum)
 - [201203-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201203-scrum)
 - [201204-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201204-scrum)
+- [201207-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201207-scrum)
+- [201208-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201208-scrum)
+- [201209-scrum](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201209-scrum)
 </details>
 
 <details><summary> 주차별 회고 </summary>
@@ -66,11 +69,11 @@
 
 <details><summary> 멘토님과의 두근두근 미팅</summary>
 
-- [201118-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-meeting)
-- [201125-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201125-meeting)
-- [201202-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201202-metting)
-- [201203-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201203-team-metting)
-- [201207-metting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201207-team-metting)
+- [201118-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201118-team-meeting)
+- [201125-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201125-team-meeting)
+- [201202-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201202-team-meeting)
+- [201203-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201203-team-meeting)
+- [201207-meeting](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/201207-team-meeting)
 </details>
 
 ### 📚 Ground Rule
