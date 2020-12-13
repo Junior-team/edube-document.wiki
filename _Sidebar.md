@@ -8,7 +8,7 @@
 
 - [📔 Skill Spec](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%94%A8-Skill-Spec)
 
-- [📁 Directory Structure]()
+- [📁 Directory Structure](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%81-Directory-Structure)
 
 - [📑 Feature List](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%93%91-Feature-List)
 
