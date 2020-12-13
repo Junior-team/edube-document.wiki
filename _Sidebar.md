@@ -4,8 +4,6 @@
 
 - [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1pfcIS6wGO8Kft20cD9c0Z9SHDwTE0-QXbkVGVtAeVes/edit?ts=5fb4da99#gid=0)
 
-- [📕 API Document](https://www.notion.so/f6e288ac74dc4ab19709c10e5951e4e7)
-
 - [📱 Prototype](https://www.figma.com/proto/OEeQ7HlivgkE5jnzQ6obtu/%EC%9D%B4%ED%82%A4%ED%83%80?node-id=1%3A2&scaling=scale-down)
 
 - [📔 Skill Spec](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/%F0%9F%94%A8-Skill-Spec)
