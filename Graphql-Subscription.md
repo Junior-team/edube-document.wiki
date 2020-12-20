@@ -51,7 +51,10 @@ pubsub.asyncIterator(CREATE_NEW_ORDER),
 
 **이를 그림으로 보면 다음과 같습니다!**
 
-![](https://i.imgur.com/O4nf6lY.png)
+
+<p align="center">
+<img width="500px" src="https://i.imgur.com/O4nf6lY.png">
+</p>
 
 
 **하지만** 제주도에 있는 사용자가 드라이버를 호출 했을 때 서울에 있는 드라이버에게 요청이 가면 안 되겠죠? 이를 해결하기 위해 저희는 **Subscription withFilter 을 활용했습니다. 말 그대로 특정 이벤트를 구독하고 있는 모든 사용자에게 알림을 주는 것이 아닌 특정 조건을 만족하는 사용자에게만 알림**을 주는 것이죠.
