@@ -1,10 +1,10 @@
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/483c4d77-9175-409b-b59d-b591b36534df/Frame_15_(1).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/483c4d77-9175-409b-b59d-b591b36534df/Frame_15_(1).png)
+![image](https://user-images.githubusercontent.com/52775389/102715188-0ad56c80-4317-11eb-88ef-81ab65342301.png)
 
 저희는 API보안을 강화하기 위하여 토큰 인증 방식을 사용하고 있습니다.
 
 ### 토큰 인증 방식? 어떻게 동작하는 건가요?
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fd855ec1-b23e-44f0-8a07-18ea617793dd/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fd855ec1-b23e-44f0-8a07-18ea617793dd/Untitled.png)
+![image](https://user-images.githubusercontent.com/52775389/102715198-188af200-4317-11eb-9846-674cee30d2a7.png)
 
 ### AccessToken의 만료기간을 설정하지 않고 계속 사용하면 되는거 아닌가요?
 
@@ -28,4 +28,4 @@ AccessToken과 RefreshToken을 모두 사용하는 것이 AccessToken만을 사�
 
 **그래서 우리는 apollo hooks의 useQuery와 useMutation을  `커스텀 훅`으로 만들어 토큰 재발급을 자동화할 수 있도록 만들었습니다.**
 
-🙆🏻‍♂️  커스텀 훅을 이용한 토큰 재발급 과정이 궁금하시다면 [여기❗️](https://www.notion.so/Custom-Hook-dfae1045230f400092b1e35f6459cbcc)를 클릭해주세요 (저희의 기술 고민 흔적을 확인할 수 있습니다! 꼭 들어와주세요 😊)
+🙆🏻‍♂️  커스텀 훅을 이용한 토큰 재발급 과정이 궁금하시다면 [여기❗️](https://www.notion.so/Custom-Hook-dfae1045230f400092b1e35f6459cbcc)를 클릭해주세요. (저희의 기술 고민 흔적을 확인할 수 있습니다! 꼭 들어와주세요 😊)
