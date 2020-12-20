@@ -31,7 +31,7 @@ GraphQL Subscription은 WebSocket을 기반으로 구현되어 있습니다.  �
 useSubscription<SubNewOrder>(**SUB_NEW_ORDER**); // **나 오더 생성 이벤트 구독할거야!!**
 ```
 
-자세한 코드가 궁금하시다면 [여기](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/routes/Driver/Main/Main.tsx)[❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 [여기](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/routes/Driver/Main/Main.tsx)[❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
 
 다음은 서버 쪽입니다. 특정 이벤트를 구독하고, 이벤트가 발생했을 때에 알림을 주기 위해 필요한 PubSub 이라는 녀석이 존재합니다. **PubSub은 Apollo Server에서 제공하는 클래스인데 특정 이벤트의 발생을 알리고(Publish) 이벤트를 감지하여(AsyncIterator) 이를 구독하고 있는 클라이언트에게 데이터를 전송할 수 있는 유용한 API를 제공합니다.**
 
