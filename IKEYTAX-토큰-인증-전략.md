@@ -32,4 +32,4 @@ AccessToken과 RefreshToken을 모두 사용하는 것이 AccessToken만을 사�
 
 **그래서 우리는 apollo hooks의 useQuery와 useMutation을  `커스텀 훅`으로 만들어 토큰 재발급을 자동화할 수 있도록 만들었습니다.**
 
-🙆🏻‍♂️  커스텀 훅을 이용한 토큰 재발급 과정이 궁금하시다면 [여기❗️](https://www.notion.so/Custom-Hook-dfae1045230f400092b1e35f6459cbcc)를 클릭해주세요. (저희의 기술 고민 흔적을 확인할 수 있습니다! 꼭 들어와주세요 😊)
+🙆🏻‍♂️  커스텀 훅을 이용한 토큰 재발급 과정이 궁금하시다면 [여기❗️](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Custom-Hook%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89-%E2%8F%B3)를 클릭해주세요. (저희의 기술 고민 흔적을 확인할 수 있습니다! 꼭 들어와주세요 😊)
