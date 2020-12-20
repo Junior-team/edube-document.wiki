@@ -25,7 +25,7 @@ useCustomQuery에서 눈여겨 봐야 할 것은 `queryResult` `callQuery` `erro
 5. errorHandler에서 리턴된 값(reQueryResult)은 토큰을 재발급받고 이전의 요청을 재요청하여 받은 정상적인 응답 데이터입니다.
 6. onStartCompleted함수는 정상적인 응답 데이터를 인자로 받고 useQuery의 onCompleted옵션(useQuery 정상적으로 동작했을 때 실행되는 함수)에 데이터를 넣습니다.
 
-자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
 
 <p align="center">
 <img width="500px" src="https://user-images.githubusercontent.com/52775389/102715304-d7dfa880-4317-11eb-8e6c-d444fce1b4dd.png">
@@ -69,7 +69,7 @@ useQuery는 최상위 컴포넌트에 선언하고 결과로 refetch를 받아 o
 4. 재요청 후 받은 정상적인 데이터를 onStartCompleted 함수 인자로 넣어 함수를 호출합니다.
 5. 재요청 시 받은 정상적인 데이터를 return합니다.
 
-자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
 
 ### 위에서 errorHandler함수를 통해 토큰을 재발급받고 이전 요청을 다시 보낸다는데 어떻게 동작하는 건가요?
 
@@ -81,7 +81,7 @@ useQuery는 최상위 컴포넌트에 선언하고 결과로 refetch를 받아 o
 2. 세 번째 인자로 받은 request(이전에 했던 요청의 refetch함수)를 이용하여 이전의 요청을 재요청합니다.
 3. 재요청으로 받은 정상적인 데이터를 리턴합니다.
 
-자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/src/hooks/useApollo.ts)를 클릭해주세요 😊
 
 <p align="center">
 <img width="500px" src="https://user-images.githubusercontent.com/52775389/102715302-d0b89a80-4317-11eb-864a-9165108fc364.png">
