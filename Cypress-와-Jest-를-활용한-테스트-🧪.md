@@ -1,4 +1,6 @@
-![image](https://user-images.githubusercontent.com/43084680/102715133-91d61500-4316-11eb-9440-ee0fe67ab1bb.png)
+<p>
+<img width="500px" src="https://user-images.githubusercontent.com/43084680/102715133-91d61500-4316-11eb-9440-ee0fe67ab1bb.png">
+</p>
 
 프로젝트의 핵심적인 기능 개발을 마친 후 그다음으로 진행한 작업은 바로 `테스트 코드 작성`! 그 과정을 소개해드립니다 😊
 
@@ -75,7 +77,7 @@ Cypress를 실행시키면 작성한 코드가 어떻게 테스트 되는지를 
 
 또한 저희는 기존의 스타일을 Ant Design으로 마이그레션하는 과정이 있었습니다. 저희의 회원가입 페이지와 로그인 페이지는 대부분 Styled Component로 작성되어 있었기 때문에 Ant Design으로 마이그레션하는 과정에서 올바르게  동작하는지에 대한 걱정이 있었습니다. 하지만 저희는 테스트 코드를 작성했기 때문에 코드 수정과 테스트를 병행하면서 작업을 진행했고 빠르게 Ant Design으로 마이그레션하는데 이점을 얻을 수 있었습니다.
 
-![Cypress](https://ibb.co/w7D98Ds)
+![Cypress](https://user-images.githubusercontent.com/52775389/102715381-6a804780-4318-11eb-8808-6182124f450e.png)
 
 ### 결론
 
