@@ -1,12 +1,14 @@
-<p>
-<img src="https://user-images.githubusercontent.com/52775389/102715188-0ad56c80-4317-11eb-88ef-81ab65342301.png" width="800px">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/52775389/102715188-0ad56c80-4317-11eb-88ef-81ab65342301.png" width="500px">
 </p>
 
 저희는 API보안을 강화하기 위하여 토큰 인증 방식을 사용하고 있습니다.
 
 ### 토큰 인증 방식? 어떻게 동작하는 건가요?
 
-![image](https://user-images.githubusercontent.com/52775389/102715198-188af200-4317-11eb-9846-674cee30d2a7.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/52775389/102715198-188af200-4317-11eb-9846-674cee30d2a7.png" width="500px">
+</p>
 
 ### AccessToken의 만료기간을 설정하지 않고 계속 사용하면 되는거 아닌가요?
 
