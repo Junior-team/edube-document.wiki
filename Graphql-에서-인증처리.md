@@ -1,4 +1,6 @@
-![thumnail](https://user-images.githubusercontent.com/49899406/102714654-846b5b80-4313-11eb-8ad8-e9e42f4d9f57.png)
+<p align="center">
+<img width="500px" src="https://user-images.githubusercontent.com/49899406/102714654-846b5b80-4313-11eb-8ad8-e9e42f4d9f57.png">
+</p>
 
 우리는 GraphQL을 사용한 Apollo Server에서 인증 과정을 어떤 식으로 처리할지에 대해 많은 고민을 했습니다. 그리고 directive를 사용하기로 했죠!
 
@@ -60,9 +62,11 @@ type Query {
 
 물론 `@auth`라는 directive에 대한 설정은 서버에 따로 정의해줘야 합니다. 
 
-자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/server/src/util/isAuthenticated.ts)를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 [**여기❗️**](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/server/src/util/isAuthenticated.ts)를 클릭해주세요 😊
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6612392f-db80-4875-ad2c-b422883abbff/Untitled_Diagram.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6612392f-db80-4875-ad2c-b422883abbff/Untitled_Diagram.png)
+<p align="center">
+<img width="500px" src="https://user-images.githubusercontent.com/52775389/102715606-efb82c00-4319-11eb-927f-d8d4ff764f22.png">
+</p>
 
 그래서 우리는 다음 그림과 같이  `@auth`라는 directive를 활용해 원하는 쿼리에만 선택적으로 인증 여부를 확인할 수 있었습니다. 로그인, 회원가입을 제외한 대부분의 쿼리에 인증 권한이 필요했기 때문에 `@auth`를 붙여줬죠.
 
