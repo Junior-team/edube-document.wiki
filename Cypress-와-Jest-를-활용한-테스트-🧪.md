@@ -31,7 +31,7 @@ API 단위로 테스트 코드를 작성하고 `올바른 결괏값이 반환`�
 
 실시간으로 뜨는 택시 호출 요청을 드라이버가 수락했을 때 실행되는 `운행 시작 API`를 아래와 같이 테스트했습니다. 오더의 아이디와 함께 해당 API를 실행합니다. 로직이 성공적으로 실행되었을 경우 `success`를 결괏값으로 반환하기 때문에 해당 `값이 들어왔는지 확인`합니다. 추가로 해당 오더를 직접 불러와서 `상태가 올바르게 바뀌었는지 확인`했습니다. 
 
-자세한 코드가 궁금하시다면 **[여기❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/server/__test__/order.spec.ts)**를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 **[여기❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/server/__test__/order.spec.ts)**를 클릭해주세요 😊
 
 ```tsx
 test('approvalOrder API 테스트', async () => {
@@ -61,7 +61,7 @@ test('approvalOrder API 테스트', async () => {
 
 Cypress는 서비스가 `사용자의 입장`에서 `사용 시나리오`대로 잘 동작하는지를 테스트합니다. 따라서 사용자에 의해서 특정 이벤트가 발생했을 때 `기대하는 동작이 나타나`고 이에 대한 `시각적 변화가 화면에 반영`되는지 확인합니다. 추가로 `올바른 데이터`를 잘 불러왔는지도 확인합니다. 
 
-자세한 코드가 궁금하시다면 **[여기❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/cypress/integration/SignIn.spec.ts)**를 클릭해주세요 😊
+> 자세한 코드가 궁금하시다면 **[여기❗️](https://github.com/boostcamp-2020/Project09-A-Uber/blob/master/client/cypress/integration/SignIn.spec.ts)**를 클릭해주세요 😊
 
 ```tsx
 it('로그인 정보가 일치하지 않을 경우 toast 메세지가 나타난다.', () => {
