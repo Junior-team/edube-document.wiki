@@ -81,11 +81,13 @@ pubsub.asyncIterator(CREATE_NEW_ORDER),
 <img width="500px" src="https://i.imgur.com/AF893D4.gif">
 </p>
 
-![](https://i.imgur.com/AF893D4.gif)
-
 채팅도 마찬가지입니다. 사용자가 채팅 생성에 대한 구독쿼리를 보내어 서버와 연결을 맺고 채팅이 생성되었을때 채팅생성을 구독하고 있는 사용자 중 Subscription withFilter를 통해 현재 매칭된 사용자에게만 채팅데이터를 전송하여 실시간으로 통신할 수 있는 것이죠!
 
-![](https://i.imgur.com/U7ivZNi.gif)
+
+<p align="center">
+<img width="500px" src="https://i.imgur.com/U7ivZNi.gif">
+</p>
+
 
 
 
