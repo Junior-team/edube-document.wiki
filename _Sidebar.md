@@ -72,6 +72,7 @@
 - [apollo server에서 사용자 인증 관리](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/apollo-server%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EA%B4%80%EB%A6%AC-%ED%86%A0%EC%9D%98)
 - [Mongoose 에서 TypeScript 사용](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/MoggoseJS-%EC%97%90%EC%84%9C-TypeSript--%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [graphql 인증 과정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Graphql-%EC%97%90%EC%84%9C-%EC%9D%B8%EC%A6%9D%EC%B2%98%EB%A6%AC)
+- [IKEYTAX 토큰인증 전략](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/IKEYTAX-%ED%86%A0%ED%81%B0-%EC%9D%B8%EC%A6%9D-%EC%A0%84%EB%9E%B5)
 
 </details>
 
