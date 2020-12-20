@@ -1,4 +1,6 @@
-![image](https://user-images.githubusercontent.com/52775389/102715188-0ad56c80-4317-11eb-88ef-81ab65342301.png)
+<p>
+<img src="https://user-images.githubusercontent.com/52775389/102715188-0ad56c80-4317-11eb-88ef-81ab65342301.png" width="800px">
+</p>
 
 저희는 API보안을 강화하기 위하여 토큰 인증 방식을 사용하고 있습니다.
 
