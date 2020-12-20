@@ -1,4 +1,4 @@
-![Test](https://ibb.co/HKSx07B)
+![image](https://user-images.githubusercontent.com/43084680/102715133-91d61500-4316-11eb-9440-ee0fe67ab1bb.png)
 
 프로젝트의 핵심적인 기능 개발을 마친 후 그다음으로 진행한 작업은 바로 `테스트 코드 작성`! 그 과정을 소개해드립니다 😊
 
