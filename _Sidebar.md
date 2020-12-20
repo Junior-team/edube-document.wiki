@@ -71,6 +71,7 @@
 - [PR 머지시 리뷰 필수 설정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/-PR-%EB%A8%B8%EC%A7%80%EC%8B%9C-%EB%A6%AC%EB%B7%B0-%ED%95%84%EC%88%98--%EB%A3%B0-%EC%84%A4%EC%A0%95)
 - [apollo server에서 사용자 인증 관리](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/apollo-server%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EA%B4%80%EB%A6%AC-%ED%86%A0%EC%9D%98)
 - [Mongoose 에서 TypeScript 사용](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/MoggoseJS-%EC%97%90%EC%84%9C-TypeSript--%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [graphql 인증 과정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Graphql-%EC%97%90%EC%84%9C-%EC%9D%B8%EC%A6%9D%EC%B2%98%EB%A6%AC)
 
 </details>
 
