@@ -77,8 +77,7 @@ Cypress를 실행시키면 작성한 코드가 어떻게 테스트 되는지를 
 
 또한 저희는 기존의 스타일을 Ant Design으로 마이그레션하는 과정이 있었습니다. 저희의 회원가입 페이지와 로그인 페이지는 대부분 Styled Component로 작성되어 있었기 때문에 Ant Design으로 마이그레션하는 과정에서 올바르게  동작하는지에 대한 걱정이 있었습니다. 하지만 저희는 테스트 코드를 작성했기 때문에 코드 수정과 테스트를 병행하면서 작업을 진행했고 빠르게 Ant Design으로 마이그레션하는데 이점을 얻을 수 있었습니다.
 
-![Cypress](https://user-images.githubusercontent.com/52775389/102715381-6a804780-4318-11eb-8808-6182124f450e.png)
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/171be1aa-f1d5-4620-9978-7f712a00696a/cypress.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201220%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201220T140852Z&X-Amz-Expires=86400&X-Amz-Signature=5945c750dce34ee4f2696ec4a9f3effc818a5193764017dddcc38198a6f813b8&X-Amz-SignedHeaders=host)
+![Cypress](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/171be1aa-f1d5-4620-9978-7f712a00696a/cypress.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201220%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201220T140852Z&X-Amz-Expires=86400&X-Amz-Signature=5945c750dce34ee4f2696ec4a9f3effc818a5193764017dddcc38198a6f813b8&X-Amz-SignedHeaders=host)
 
 
 ### 결론
