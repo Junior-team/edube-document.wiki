@@ -74,6 +74,7 @@
 - [graphql 인증 과정](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Graphql-%EC%97%90%EC%84%9C-%EC%9D%B8%EC%A6%9D%EC%B2%98%EB%A6%AC)
 - [IKEYTAX 토큰인증 전략](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/IKEYTAX-%ED%86%A0%ED%81%B0-%EC%9D%B8%EC%A6%9D-%EC%A0%84%EB%9E%B5)
 - [Custom Hook을 이용한 토큰 재발급 ⏳](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Custom-Hook%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89-%E2%8F%B3)
+- [Cypress 와 Jest 를 활용한 테스트 🧪](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/Cypress-%EC%99%80-Jest-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%F0%9F%A7%AA)
 
 </details>
 
