@@ -1,4 +1,6 @@
-![](https://i.imgur.com/Xpc6NjM.png)
+<p align="center">
+<img width="500px" src="https://i.imgur.com/Xpc6NjM.png">
+</p>
 
 
 ### 바쁘신 분들을 위한 3줄 요약!
