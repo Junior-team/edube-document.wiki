@@ -10,6 +10,8 @@
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
+- [Team Develop Schedule]()
+
 </details>
 
 ### 📚 Ground Rule
