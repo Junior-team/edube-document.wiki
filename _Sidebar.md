@@ -6,11 +6,9 @@
 
 - [📱 Prototype](https://www.figma.com/proto/83sQzXod3EimvcF7lnc3DC/%EC%9B%8C%EB%94%94?node-id=2228%3A21992&scaling=scale-down&page-id=2221%3A10773)
 
-- [📰 Data Flow](https://www.notion.so/bb4be9f7a3564bb7a871c3d5f0d8c973#d311e5ff896a47e393031a05ad81d864)
-
 - [📁 Directory Structure](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%81-Directory-Structure)
 
-- [📑 Feature List](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%91-Feature-List)
+- [📰 Data Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%91-Feature-List)
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
