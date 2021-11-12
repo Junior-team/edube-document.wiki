@@ -16,31 +16,6 @@
 
 </details>
 
-### 👨‍💻 Agile Process
-
-<details><summary> Daily Scrum</summary>
-
-- [211115-scrum]()
-
-</details>
-
-<details><summary> 주차별 회고 </summary>
-
-- [1주차 회고]()
-
-
-</details>
-
-
-<details><summary> 기술관련 내용 논의 </summary>
-
-- [JWT Token이란]()
-- [GraphQL 이란?]()
-
-
-</details>
-
-
 ### 📚 Ground Rule
 
 - [Team Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%95-Team-Rule)
