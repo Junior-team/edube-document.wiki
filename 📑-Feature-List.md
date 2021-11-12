@@ -1,5 +1,4 @@
 ### Feature List
-[전체 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F83sQzXod3EimvcF7lnc3DC%2F%25EC%259B%258C%25EB%2594%2594%3Fnode-id%3D2221%253A10773
 
 ### **멘티 액션 flow**
 
