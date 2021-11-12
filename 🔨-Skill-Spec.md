@@ -12,7 +12,7 @@
 - Language: TypeScript
 - Testing: Postman
 
-# front-end
+# Front-end
                                             
 ## Language 선정 이유
 
