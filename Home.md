@@ -4,6 +4,7 @@
 ```
 ### 🙈 Wordi 팀원 🙈 
 
-| -------- | -------- |
+| FE | BE |
+| :--------: | :--------: |
 |[이주영(tTab1204)](https://github.com/tTab1204)|[정수범(Jsim6342)](https://github.com/Jsim6342) |
 |[ENTJ]|[INFP]|
