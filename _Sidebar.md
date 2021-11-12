@@ -4,6 +4,8 @@
 
 - [📔 Skill Spec [FE]](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%94%A8-Skill-Spec-%5BFE%5D)
 
+- [📔 Skill Spec [BE]](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D)
+
 - [📱 Prototype](https://www.figma.com/proto/83sQzXod3EimvcF7lnc3DC/%EC%9B%8C%EB%94%94?node-id=2228%3A21992&scaling=scale-down&page-id=2221%3A10773)
 
 - [📰 Data Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%A7%BE-Data-Flow)
