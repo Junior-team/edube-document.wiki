@@ -8,7 +8,7 @@
 
 - [📁 Directory Structure](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%81-Directory-Structure)
 
-- [📰 Data Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%91-Feature-List)
+- [📰 Data Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%A7%BE-Data-Flow)
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
