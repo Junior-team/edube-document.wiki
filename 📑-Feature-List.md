@@ -1,5 +1,5 @@
 ## Feature List
-🧾 [전체 데이터 플로우 확인하기](https://www.notion.so/bb4be9f7a3564bb7a871c3d5f0d8c973#d311e5ff896a47e393031a05ad81d864)
+🧾 [전체 데이터 플로우 확인하기](https://www.figma.com/file/83sQzXod3EimvcF7lnc3DC?embed_host=notion&kind=&node-id=2221%3A10773&viewer=1)
 
 ### **멘티 액션 flow**
 
