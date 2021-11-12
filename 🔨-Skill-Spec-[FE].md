@@ -1,26 +1,4 @@
-### Skill Spec
-
-#### back-end
-
-- NodeJS Web Framework: express
-    - 선정 이유: 학습 기간 중에 가장 많이 사용해본 웹 프레임워크로 이번 미션에서 새롭게 사용해보는 기술이 많기 때문에 웹 프레임워크는 모두가 익숙한 프레임워크로 진행하는게 좋을 것 같다고 판단함
-- Graphql Server: Apollo Server
-- Database: MongoDB (ODM: mongoose)
-    - 선정 이유: 프로젝트 특성상 지도 컴포넌트를 통한 실시간 위치공유가 활발히 일어나기 때문에 속도가 느린 관계형 데이터베이스보다는 NOSQL인 몽고디비가 적합하다고 판단함(?)
-- Auth: passport
-- Node Process Manager: PM2
-- Language: TypeScript
-- Testing: Postman
-
-# Front-end
-                                            
-## Language 선정 이유
-
-**1.  Typescript**
-
-- 정적 타입을 지원하기 때문에 컴파일단계에서 오류를 포착할 수 있음. 이는 코드의 가독성을 높이고 디버깅을 쉽게 할 수 있음.
-- 팀원들과 초기 회의 때, 모두가 해커톤 이후에도 진행 중인 프로젝트를 지속적으로 개발할 의향이 있다고 말하였음. 따라서 추후 유지/보수를 생각해서라도 Typescript를 사용하는 것이 Javascript를 사용하는 것보다 더 좋다고 판단하였음.
-
+# Skill Spec
 ## Framework, Library 선정 이유
 
 **1. React Framework: CRA(create-react-app)**
