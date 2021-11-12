@@ -1,14 +1,5 @@
 ### Feature List
-
-[메인 플로우 기능 정리](https://www.notion.so/9fc84ca2af77489bb6a9357054cdcccb)
-
-[전체 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F83sQzXod3EimvcF7lnc3DC%2F%25EC%259B%258C%25EB%2594%2594%3Fnode-id%3D2221%253A10773)
-
-전체 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭
-
-[페이지별 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Fproto%2F83sQzXod3EimvcF7lnc3DC%2F%25EC%259B%258C%25EB%2594%2594%3Fpage-id%3D2221%253A10773%26node-id%3D2221%253A10792%26viewport%3D241%252C48%252C0.11%26scaling%3Dscale-down-width)
-
-페이지별 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭
+[전체 데이터 플로우 확인하기 - 우측 상단의 전체화면 버튼 클릭](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F83sQzXod3EimvcF7lnc3DC%2F%25EC%259B%258C%25EB%2594%2594%3Fnode-id%3D2221%253A10773
 
 ### **멘티 액션 flow**
 
