@@ -1,5 +1,5 @@
-## Data Flow (이 wiki는 ERD, API 명세서로 대체될 wiki입니다.)
-🧾 [전체 데이터 플로우 확인하기](https://www.figma.com/file/83sQzXod3EimvcF7lnc3DC?embed_host=notion&kind=&node-id=2221%3A10773&viewer=1)
+## Action Flow
+🧾 [전체 액션 플로우 확인하기](https://www.figma.com/file/83sQzXod3EimvcF7lnc3DC?embed_host=notion&kind=&node-id=2221%3A10773&viewer=1)
 
 ### **멘티 액션 flow**
 
