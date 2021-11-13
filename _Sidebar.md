@@ -12,7 +12,7 @@
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
-- 📰 [Team Develop Schedule]()
+- 📰 [Team Develop Schedule](https://docs.google.com/spreadsheets/d/1PvN-VDS-5juqqID9342OCRrCo8649ipR/edit#gid=804223889)
 
 </details>
 
