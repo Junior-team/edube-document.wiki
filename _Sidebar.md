@@ -10,7 +10,7 @@
 
 - [📜 API document](https://docs.google.com/spreadsheets/d/1GVCOOog0aMJQJciy1hxBU1nZg3VSCIUk/edit#gid=990061567)
 
-- [📰 Data Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%A7%BE-Data-Flow)
+- [📰 Action Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%A7%BE-Action-Flow)
 
 - [📱 Prototype](https://www.figma.com/proto/83sQzXod3EimvcF7lnc3DC/%EC%9B%8C%EB%94%94?node-id=2228%3A21992&scaling=scale-down&page-id=2221%3A10773)
 
