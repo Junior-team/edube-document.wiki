@@ -6,7 +6,7 @@
 
 - [🛠 Skill Spec [BackEnd]](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D)
 
-- [📦 DataBase](https://drive.google.com/drive/folders/1H-KRQxB1fVO36yGAuw9ruwoOdN8MUZd4)
+- [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
 - [📜 API document](https://docs.google.com/spreadsheets/d/1GVCOOog0aMJQJciy1hxBU1nZg3VSCIUk/edit#gid=990061567)
 
