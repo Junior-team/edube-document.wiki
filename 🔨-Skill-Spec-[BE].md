@@ -31,15 +31,16 @@ Git 웹 호스팅 서비스
 
 ## ComputeEngine 결정 & 서버 배포 및 배포 자동화
 
-**컴퓨팅 파워 출처**
+```
+컴퓨팅 파워 출처
 - 클라우드 플랫폼
 
-**클라우드 플랫폼**
+클라우드 플랫폼
 - AWS(Amazon Web Service)
 
-**컴퓨팅 엔진(AWS 기준)**
+컴퓨팅 엔진(AWS 기준)
 - EC2(Elastic Compute Cloud)
-    
+```
     
 
 ### 컴퓨팅 엔진 결정 & 서버 배포 선정 이유
@@ -52,20 +53,20 @@ Git 웹 호스팅 서비스
 
 ## API 설계 원칙, 문서화 방식, 직렬화 포맷
 
-
-**API 설계 원칙**
+```
+API 설계 원칙
 - HTTP API
 
-**API 문서화 방식**
+API 문서화 방식
 - Excel
 - Swagger
 
-**직렬화 포맷**
+직렬화 포맷
 - JSON
 
-**JSON key 네이밍 룰**
+JSON key 네이밍 룰
 - 카멜 케이스(Camel Case)를 사용한다. `ex) 'signinDate'`
-
+```
 
 ### API 설계 원칙, 문서화 방식, 직렬화 포맷 선정 이유
 
@@ -78,13 +79,13 @@ Git 웹 호스팅 서비스
 
 ## 사용자 인증 방식
 
-
-**인증 정보의 위치**
+```
+인증 정보의 위치
 - Authorization 헤더
 
-**인증 스키마**
+인증 스키마
 - [비표준] JWT, 또는 JWT를 사용하는 Bearer
-
+```
 
 ### 사용자 인증 방식 선정 이유
 
@@ -95,19 +96,19 @@ Git 웹 호스팅 서비스
 
 ## 데이터베이스 선정
 
-
-**데이터베이스**
+```
+데이터베이스
 - RDB
 
-**DB 호스팅 위치**
+DB 호스팅 위치
 - RDS(Relational Database Service)
 
-**데이터베이스 엔진**
+데이터베이스 엔진
 - MySQL
 
-**MySQL Driver(클라이언트)**
+MySQL Driver(클라이언트)
 - DataGrip
-
+```
 
 ### 데이터베이스 선정 이유
 
@@ -120,28 +121,28 @@ Git 웹 호스팅 서비스
 
 ## 기술 스택 정의 & 의존성 관리도구
 
-
-**프로그래밍 언어**
+```
+프로그래밍 언어
 - Java
 
-**프레임워크**
+프레임워크
 - Spring Boot
 - Spirng Web
 - Spring Data
 
-**DB 접근 기술**
+DB 접근 기술
 - JPA
 - 스프링 데이터 JPA
 - QueryDSL
 
-**의존성 관리 도구**
+의존성 관리 도구
 - gradle
 
-**라이브러리**
+라이브러리
 - Lombok
 - Springfox Boot Starter
 - Bean Validation
-
+```
 
 ### 기술 스택 정의 & 의존성 관리도구 선정 이유
 
@@ -157,13 +158,13 @@ Git 웹 호스팅 서비스
 
 ## 어플리케이션 레벨 의사결정
 
-
-**시각 데이터 저장 방식**
+```
+시각 데이터 저장 방식
 - UTC 기준의 시각 문자열
 
-**시각 데이터 표현 방식**
+시각 데이터 표현 방식
 - YYYY-MM-DD HH:mm:ss.SSS
-
+```
 
 ### 시각 데이터 선정 이유
 
