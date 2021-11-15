@@ -18,6 +18,19 @@
 
 </details>
 
+### 👨‍💻 Agile Process
+<details>
+  <summary>Daily Scrum</summary>
+  <div markdown="1">   
+   <li><a href="#">21.11.15-scrum</a></li>
+   <li><a href="#">21.11.16-scrum</a></li>
+  </div>
+</details>
+ 
+
+
+
+
 ### 📚 Ground Rule
 
 - [Team Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%95-Team-Rule)
