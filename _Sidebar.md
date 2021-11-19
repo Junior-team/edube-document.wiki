@@ -25,6 +25,7 @@
    <li><a href="https://github.com/Team-Wordi/Wordi/wiki/21.11.15-scrum">21.11.15-scrum</a></li>
    <li><a href="https://github.com/Team-Wordi/Wordi/wiki/21.11.16-scrum">21.11.16-scrum</a></li>
    <li><a href="https://github.com/Team-Wordi/Wordi/wiki/21.11.17-scrum">21.11.17-scrum</a></li>
+   <li><a href="https://github.com/Team-Wordi/Wordi/wiki/21.11.18-scrum">21.11.18-scrum</a></li>
   </div>
 </details>
  
