@@ -8,7 +8,7 @@
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
-- [📜 API document](https://docs.google.com/spreadsheets/d/1GVCOOog0aMJQJciy1hxBU1nZg3VSCIUk/edit#gid=990061567)
+- [📜 API document](https://documenter.getpostman.com/view/16596703/UVJWoyrR)
 
 - [📰 Action Flow](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%A7%BE-Action-Flow)
 
