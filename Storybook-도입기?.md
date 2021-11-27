@@ -34,6 +34,8 @@
 ### 스토리는 어떻게 작성하나요?
 
 ```js
+// Checkbox.stoires.tsx
+
 import React, { useState } from 'react';
 import Checkbox from './Checkbox';
 
@@ -52,8 +54,21 @@ export const BasicCheckbox = () => {
 };
 ```
 
+- 스토리를 적는 방식은 [공식 문서](https://storybook.js.org/docs/react/writing-stories/introduction)를 참조했습니다.
+- 위의 스토리는 임시로 테스트를 위해 작성한 코드입니다.
 
+### 어떤 규칙을 가지고 만들 것인가요?
+- 스토리를 작성할 때 정해야 할 컨벤션은 'title'과, named export 되는 컴포넌트들의 이름입니다.
 
+#### 1. title
+- 저는 Pascal Case로 작성했으며, `컴포넌트.stories.tsx`로 작성하는 혼자만의 룰을 만들었습니다.
+> `Checkbox.stoires.tsx`
+
+#### 2. named export
+- 저는 위의 Checkbox 컴포넌트 예시에서는 'Basic'으로 이름을 붙였는데, 확인하고 싶은 UI 목적에 맞는 이름이 붙여지는 걸로 룰을 정했습니다. (가령, Checkbox 옆에 `label`이 있다면 해당 컴포넌트의 이름은 `LabeledCheckbox`가 될 수 있겠네요!)
 
 ### 참조 링크
+- [How to write stories](https://storybook.js.org/docs/react/writing-stories/introduction)
+- [React를 위한 Storybook 튜토리얼](https://storybook.js.org/tutorials/intro-to-storybook/react/ko/get-started/)
 - 
+- [[SOCAR FRAME 만들기 #3] 컴포넌트, 제대로 만들어 쉽게 쓰자! (1탄) - 쏘카 디자이너와 개발자가 컴포넌트를 만드는 방식](https://tech.socarcorp.kr/design/2020/07/31/component-01.html)
