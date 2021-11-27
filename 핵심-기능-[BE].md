@@ -25,6 +25,7 @@
   - @UnAuth 어노테이션을 만들어서 인가가 필요하지 않은 API 메서드에 명시하였습니다. 그 후, Interceptor에서 @UnAuth 어노테이션을 체크하여 로그인이 필요한 API와 그렇지 않은 API를 구분하였습니다.
   - @Auth 어노테이션은 차후 관리자 유저 인가 처리를 위해 생성 및 관련 로직을 구현하였습니다.
 
+<br>
 
 ### 2️⃣ Controller
 
@@ -36,6 +37,7 @@
 - **결과 응답** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/controller/MentorApiController.java#L47)
   - Service 계층에서 넘어온 로직 처리 결과(메세지)를 ResponseEntity 객체에 담아 화면단에 응답해줍니다.
    
+<br>
 
 ### 3️⃣ Service
 
@@ -49,7 +51,7 @@
 - **stream() 활용** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/service/MentorService.java#L57)
   - stream()을 활용하여 코드의 가독성을 높히고, 간결한 코드를 만들었습니다.
 
-
+<br>
 
 ### 4️⃣ Repository
 
@@ -63,7 +65,8 @@
   - 페치 조인을 활용하여 기본적인 1 + N 이슈를 해결했습니다.
   - 한 쿼리에서 OneToMany 관계를 여러 번 페치 조인 해야할 경우, Batch Size를 설정하여 지연 로딩으로 1 + N 이슈를 해결했습니다.
    
-   
+<br>   
+
 ### 5️⃣ Etc
    
 - **타입 검증 처리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/controller/dto/UserDto.java#L22)
