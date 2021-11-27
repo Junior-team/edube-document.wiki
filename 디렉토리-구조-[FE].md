@@ -17,3 +17,8 @@
  ┣ 📜.prettierrc        # prettier 설정 파일
  ┣ 📜tsconfig.json      # 타입스크립트 설정 파일
 ```
+
+- 공통 컴포넌트는 `components` 디렉토리 하위의 `common` 폴더 내에 있습니다.
+- 각 페이지에서만 사용되는 컴포넌트는 `components` 디렉토리 하위의 각 페이지명에 해당하는 폴더 내에 있습니다.
+- ex) `src/components/Main`, `src/components/MentorList` 
+- 아이콘 컴포넌트는 'components` 디렉토리 하위의 `icon` 폴더 내에 있습니다.
