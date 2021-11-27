@@ -93,10 +93,17 @@ export const Tertiary = () => <Button background="#ff0" label="Button3" />;
 ```
 
 ### 결론
-- 사실, 개발 기간도 매우 짧고 
+사실, 리액트를 쭉 사용해오고 있었지만 컴포넌트 단위로 개발을 하는 건 이번 해커톤 프로젝트가 처음이었습니다. 그래서 재사용성이 높은 컴포넌트를 개발하는 데에 많은 이슈가 있었습니다😂
+
+가령, 제가 개발한 `DropdownMenu` 컴포넌트 같은 경우에는 내부 옵션의 글자 수에 따라 컴포넌트의 스타일이 깨질 수도 있기 때문에, 가변적으로 설정했던 `width` 속성을 디자이너 분과 다시 논의 후 `max-width`를 설정하는 등 여러 시행착오가 있었습니다.
+
+이런 경우 스토리북을 배포해서 디자이너 분이 배포된 컴포넌트를 확인해서 빠른 수정이 가능할 수도 있겠다는 생각을 했습니다. 물론, 지금은 그렇게 할 경우 배보다 배꼽이 더 커져버리는 상황이 올 것 같아서.. 그렇게까지는 시도하지 못하고 언젠가 여유가 생기고 기회가 된다면 디자이너 분과 스토리북을 통해 효율적인 의사소통을 할 수 있겠다라는 막연한 생각을 하기도 했습니다😊
+
+디자이너와 개발자의 협업에 대해 전혀 지식이 없었던 제게, Storybook 도입을 위한 이번 공부가 많은 도움이 되었습니다!
 
 ### 참조 링크
 - [How to write stories](https://storybook.js.org/docs/react/writing-stories/introduction)
 - [React를 위한 Storybook 튜토리얼](https://storybook.js.org/tutorials/intro-to-storybook/react/ko/get-started/)
-- 
+- [Storybook 소개](https://www.howdy-mj.me/storybook/01-introduction/)
+- [[SOCAR FRAME 만들기 #3] 컴포넌트, 제대로 만들어 쉽게 쓰자! (2탄) - 컴포넌트 구축 프로세스와 개발 우선순위 설정하기](https://tech.socarcorp.kr/design/2020/09/08/component-02.html)
 - [[SOCAR FRAME 만들기 #3] 컴포넌트, 제대로 만들어 쉽게 쓰자! (1탄) - 쏘카 디자이너와 개발자가 컴포넌트를 만드는 방식](https://tech.socarcorp.kr/design/2020/07/31/component-01.html)
