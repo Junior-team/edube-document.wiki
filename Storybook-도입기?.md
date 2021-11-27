@@ -67,6 +67,29 @@ export const BasicCheckbox = () => {
 #### 2. named export
 - 저는 위의 Checkbox 컴포넌트 예시에서는 'Basic'으로 이름을 붙였는데, 확인하고 싶은 UI 목적에 맞는 이름이 붙여지는 걸로 룰을 정했습니다. (가령, Checkbox 옆에 `label`이 있다면 해당 컴포넌트의 이름은 `LabeledCheckbox`가 될 수 있겠네요!)
 
+- 아래는 named export가 여러 개 있는 스토리 예시입니다.
+
+```js
+import { Button } from './Button';
+
+export default {
+  component: Button,
+  title: 'Components/Button',
+}
+export const Primary = () => <Button background="#ff0" label="Button1" />;
+export const Secondary = () => <Button background="#ff0" label="Button2" />;
+export const Tertiary = () => <Button background="#ff0" label="Button3" />;
+```
+
+#### 3. 스토리 파일 위치
+- 컴포넌트 파일과 같은 디렉토리에 위치하도록 룰을 정하였습니다.
+```js
+ - components
+   - action
+      - SnsButton.tsx
+      - SnsButton.stories.tsx
+```
+
 ### 참조 링크
 - [How to write stories](https://storybook.js.org/docs/react/writing-stories/introduction)
 - [React를 위한 Storybook 튜토리얼](https://storybook.js.org/tutorials/intro-to-storybook/react/ko/get-started/)
