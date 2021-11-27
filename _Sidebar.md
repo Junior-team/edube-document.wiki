@@ -22,7 +22,8 @@
 - 
 
 ### 🎅 Back-End
-- 
+- [핵심 기능]()
+- [트러블 슈팅]()
 
 ### 👨‍💻 Agile Process
 <details>
