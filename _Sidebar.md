@@ -24,7 +24,7 @@
 
 ### 🎅 Back-End
 - [디렉토리 구조](https://github.com/Team-Wordi/Wordi/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%5BBE%5D)
-- [핵심 기능]()
+- [핵심 기능](https://github.com/Team-Wordi/Wordi/wiki/%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%5BBE%5D)
 - [트러블 슈팅]()
 
 ### 👨‍💻 Agile Process
