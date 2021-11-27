@@ -19,7 +19,7 @@
 </details>
 
 ### 🌐 Front-End
-- [디렉토리 구조]()
+- [디렉토리 구조](https://github.com/Team-Wordi/Wordi/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%5BFE%5D)
 
 
 ### 🎅 Back-End
