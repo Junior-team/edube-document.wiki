@@ -18,6 +18,12 @@
 
 </details>
 
+### 👳‍♂️ Front End
+- 
+
+### 🎅 Back End
+- 
+
 ### 👨‍💻 Agile Process
 <details>
   <summary>Daily Scrum</summary>
@@ -38,8 +44,6 @@
 
   </div>
 </details>
-
-
 
 
 
