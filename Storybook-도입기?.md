@@ -1,20 +1,56 @@
 ### 왜 도입했나요?
-먼저, 저는 이번 프로젝트를 진행하면서 디자이너와 **'처음으로'** 협업을 시작하게 되었습니다! 디자이너분이 피그마에 만든 컴포넌트의 스타일에 맞춰서 작업을 하고, 그 컴포넌트를 조립하며 쌓아올려 페이지를 만드는 방식으로 작업을 진행했습니다. 
-
-이렇게 컴포넌트를 조립하며 페이지를 만들게 되니, 자연스럽게 공통적으로 여러 곳에서 사용되는 컴포넌트(이하 **공통 컴포넌트**)의 경우는 재사용성과 확장성을 고려해야 했습니다.
+먼저, 저는 이번 프로젝트를 진행하면서 디자이너와 **'처음으로'** 협업을 시작하게 되었습니다! 디자이너분이 Figma에 만든 컴포넌트의 스타일에 맞춰서 작업을 하고, 그 컴포넌트를 조립하며 쌓아올려 페이지를 만드는 방식으로 작업을 진행했습니다. - 제가 진행한 방식은 [컴포넌트 기반 개발(CDD)](https://www.componentdriven.org/) 방법론 - 이라고 합니다.
 
 (저희 디자이너 분이 작업해주신 컴포넌트들입니다!)
 
+<img src="https://user-images.githubusercontent.com/66458836/143689486-63ca510e-40da-4648-aef7-f3e9394c0194.png" width="40%" height="20%" />
+
+이렇게 컴포넌트를 조립하며 페이지를 만들게 되니, 자연스럽게 공통적으로 여러 곳에서 사용되는 컴포넌트(이하 **공통 컴포넌트**)의 경우는 재사용성과 확장성을 고려해야 했습니다.
+
+그런데 여기서 든 의문은 다음과 같습니다.
+> ❓ 컴포넌트의 스타일을 미리 정하고 개발하는 곳이 많을텐데, 그런 곳은 어디서 컴포넌트를 확인하지? 그냥 개발 중인 화면에 잠깐 넣어서 확인하나?
+
+저는 이후로 쭉 디자이너분이 정해주신 스타일에 따라 제가 개발한 컴포넌트를 한 곳에서 확인할 방법이 없을까.. 라는 생각을 하고 있었습니다. 추후 새로운 FE 팀원을 구하게 되어서 협업을 진행하게 된다면 이렇게 공통 컴포넌트를 한 곳에서 확인한다면 매우 유용할 것이라고 생각이 되었습니다. 재사용이 될 것이니까요!
+
+하지만 일단 시연 영상을 만들기 위해 제가 FE 작업을 최대한 빨리 끝내야 했기 때문에, 당장에 UI 컴포넌트 개발 도구를 도입하지 못하고 영상 제작이 끝나고 잠깐 여유가 생겼을 때 이렇게 Storybook이라는 개발 도구를 찾아 도입하게 되었습니다.
+
+![image](https://user-images.githubusercontent.com/66458836/143690000-3a03fa1d-92bb-490a-bb9f-ce2b295fcbd2.png)
 
 
-가령, 저희 팀이 
+### 그래서 Storybook? 그게 뭔가요? 
 
+> Storybook runs outside of the main app so users can develop UI components in isolation without worrying about app specific dependencies and requirements.
 
-### Storbook? 그게 뭔가요? 
-- 스토리북(Storybook)은 한 문장으로 정의가 어려울 정도로 다양한 방식으로 사용되고 있는 UI 컴포넌트 개발 도구입니다.
-- 스토리북의 [정의](https://www.howdy-mj.me/storybook/01-introduction/)에 대해서는 이 링크를 참조해주세요.
+- 스토리북은 외부 영향을 받지 않는 독립적인 UI Component입니다.
+- 스토리북을 사용해 배포까지 한다면 디자이너와의 협업, 컴포넌트 스펙 문서화 등의 이점을 가져갈 수 있습니다.
 
+### 결과물은 어떻게 생겼나요?
+![image](https://user-images.githubusercontent.com/66458836/143690196-c2465490-e895-482e-ab78-0395c6ee0a93.png)
 
+- 위와 같이 Checkbox 라는 컴포넌트를 개발했다고 했을 때, 저렇게 스토리북을 실행하면 한 눈에 확인할 수 있고 기능 테스트까지 진행이 가능합니다.
+
+- 또한, 컴포넌트에 필요한 props가 뭔지 바로 파악할 수 있어 협업에서 큰 이점이 있습니다.
+
+### 스토리는 어떻게 작성하나요?
+
+```js
+import React, { useState } from 'react';
+import Checkbox from './Checkbox';
+
+export default {
+  component: Checkbox,
+  title: 'Components/Inputs/Checkbox',
+};
+export const BasicCheckbox = () => {
+  const [isChecked, setIsChecked] = useState<boolean>(false);
+  const onChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setIsChecked(e.target.checked);
+  };
+  return (
+    <Checkbox id="checkbox" checked={isChecked} onChange={onChange} />
+  );
+};
+```
 
 
 
