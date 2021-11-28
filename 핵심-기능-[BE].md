@@ -18,6 +18,7 @@
 ### 1️⃣ Interceptor
 
 
+![](https://user-images.githubusercontent.com/70616657/143726481-6953f53c-8ccf-4e4c-9933-d3345abe3b32.png)
 - **Preflight Request 처리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/commons/interceptor/LoginCheckInterceptor.java#L35-L38)
   - 브라우저는 요청을 보내기 전 Preflight Request를 우선적으로 보내기 때문에 Interceptor에서 토큰을 검사하기 위해 Preflight Request를 가장 먼저 선별, 처리해 주었습니다.
 
@@ -29,6 +30,7 @@
 
 ### 2️⃣ Controller
 
+![](https://user-images.githubusercontent.com/70616657/143726497-8a1dd208-c65a-4bad-ac11-9500e38b50cf.png)
 
 - **요청 처리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/controller/MentorApiController.java#L46)
   - Controller에서는 요청을 화면단에서 넘어온 요청을 받고, Service 계층에 로직 처리를 위임합니다.
@@ -40,6 +42,8 @@
 <br>
 
 ### 3️⃣ Service
+
+![](https://user-images.githubusercontent.com/70616657/143726510-ee66aaca-1822-44cd-ab18-d14a938ef22a.png)
 
 
 - **검증 및 예외처리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/service/MentorService.java#L59)
@@ -55,6 +59,8 @@
 
 ### 4️⃣ Repository
 
+![](https://user-images.githubusercontent.com/70616657/143726528-89afd163-1c80-4086-b1be-486243aeaa0b.png)
+
 - **Repository 분리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/domain/mentor/repository/MentorRepositoryImpl.java#L18)
   - 핵심 쿼리를 갖는 Repository 메서드는 스프링 데이터 JPA Repository에 구현하였습니다.
   - 그 외 단일 화면에 맞춘 쿼리는 따로 RepositoryImpl을 구현하여 핵심 쿼리 메서드와 분리하여 관리했습니다.
@@ -68,6 +74,8 @@
 <br>   
 
 ### 5️⃣ Etc
+
+![](https://user-images.githubusercontent.com/70616657/143726545-ca63fa9e-fdc5-4456-ae77-dcc1ec0114f0.png)
    
 - **타입 검증 처리** :pushpin: [코드 확인](https://github.com/Team-Wordi/Wordi/blob/f3ddf8c261041dfd815ddaa694a48e35890c182e/server/wordi/src/main/java/com/pm/wordi/controller/dto/UserDto.java#L22)
    - Bean Validation을 활용하여 DTO에서 타입(형식) 검증을 수행하였습니다. 이를 통해 기본적인 타입 검증 로직을 비즈니스 로직과 분리하였습니다.
