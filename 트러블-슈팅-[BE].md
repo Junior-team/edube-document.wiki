@@ -2,6 +2,7 @@
 ```
 Wordi 프로젝트를 진행하면서 마주한 몇 가지 트러블 슈팅을 적어보았습니다.
 ```
+<br>
 
 <details>
 <summary>Spring 내부 에러처리 관련</summary>
