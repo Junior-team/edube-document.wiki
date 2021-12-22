@@ -34,7 +34,7 @@
 - [🎇 트러블 슈팅]()
 
 ### 🌐 Back-End(Java-chatbot)
-- [🛠 Skill Spec]()
+- [🛠 Skill Spec](https://github.com/Junior-team/edube-document/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D)
 - [📁 디렉토리 구조]()
 - [📜 API document]()
 - [🔎 핵심 기능]()
