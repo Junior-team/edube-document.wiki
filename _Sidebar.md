@@ -13,41 +13,59 @@
 - [📝 Team Develop Schedule]()
 
 
-### 🌐 Front-End
-- [🛠 Skill Spec]()
-- [📁 디렉토리 구조]()
-- [🔎 핵심 기능]()
-- [🎇 트러블 슈팅]()
+### 🗂 Repositories
+<details>
+  <summary>🌐 Front-End_by 신혜리</summary>
+  <div markdown="1">   
+    <li><a href="">🛠 Skill Spec</a></li>
+    <li><a href="">📁 디렉토리 구조</a></li>
+    <li><a href="">🔎 핵심 기능</a></li>
+    <li><a href="">🎇 트러블 슈팅</a></li>
+  </div>
+</details>
 
-### 🌐 Back-End(Node.js)
-- [🛠 Skill Spec]()
-- [📁 디렉토리 구조]()
-- [📜 API document]()
-- [🔎 핵심 기능]()
-- [🎇 트러블 슈팅]()
+<details>
+  <summary>🌐 Back-End(Node.js)_by 조준기</summary>
+  <div markdown="1">   
+    <li><a href="">🛠 Skill Spec</a></li>
+    <li><a href="">📁 디렉토리 구조</a></li>
+    <li><a href="">📜 API document</a></li>
+    <li><a href="">🔎 핵심 기능</a></li>
+    <li><a href="">🎇 트러블 슈팅</a></li>
+  </div>
+</details>
 
-### 🌐 Back-End(Java)
-- [🛠 Skill Spec]()
-- [📁 디렉토리 구조]()
-- [📜 API document]()
-- [🔎 핵심 기능]()
-- [🎇 트러블 슈팅]()
+<details>
+  <summary>🌐 Back-End(Java)_by 이용선</summary>
+  <div markdown="1">   
+    <li><a href="">🛠 Skill Spec</a></li>
+    <li><a href="">📁 디렉토리 구조</a></li>
+    <li><a href="">📜 API document</a></li>
+    <li><a href="">🔎 핵심 기능</a></li>
+    <li><a href="">🎇 트러블 슈팅</a></li>
+  </div>
+</details>
 
-### 🌐 Back-End(Java-chatbot)
-- [🛠 Skill Spec](https://github.com/Junior-team/edube-document/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D)
-- [📁 디렉토리 구조]()
-- [📜 API document]()
-- [🔎 핵심 기능]()
-- [🎇 트러블 슈팅]()
+<details>
+  <summary>🌐 Back-End(Java-chatbot)_by 정수범</summary>
+  <div markdown="1">   
+    <li><a href="https://github.com/Junior-team/edube-document/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D">🛠 Skill Spec</a></li>
+    <li><a href="">📁 디렉토리 구조</a></li>
+    <li><a href="">📜 API document</a></li>
+    <li><a href="">🔎 핵심 기능</a></li>
+    <li><a href="">🎇 트러블 슈팅</a></li>
+  </div>
+</details>
 
 
 ### 👨‍💻 Agile Process
 <details>
-  <summary>Week Scrum</summary>
+  <summary>회의록</summary>
   <div markdown="1">   
-   <li><a href="#">21.11.15-scrum</a></li>
-
-
+   <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-08)">주간 회의(21.12.8)</a></li>
+   <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-15)">주간 회의(21.12.15)</a></li>
+   <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%9E%84%EC%8B%9C-%ED%9A%8C%EC%9D%98(2021-12-18)">임시 회의(21.12.18)</a></li>
+   <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-21)">주간 회의(21.12.21)</a></li>
   </div>
 </details>
 
