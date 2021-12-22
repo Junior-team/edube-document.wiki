@@ -47,7 +47,7 @@
 </details>
 
 <details>
-  <summary>🌐 Back-End(Java-chatbot)_by 정수범</summary>
+  <summary>🌐 Back-End(Java-Chatbot)_by 정수범</summary>
   <div markdown="1">   
     <li><a href="https://github.com/Junior-team/edube-document/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D">🛠 Skill Spec</a></li>
     <li><a href="">📁 디렉토리 구조</a></li>
