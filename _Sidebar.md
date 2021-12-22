@@ -1,4 +1,4 @@
-### [🏠 Home]()
+### [🏠 Home](https://github.com/Junior-team/edube-document/wiki)
 
 ### 📆 Common
 
@@ -16,7 +16,6 @@
 ### 🌐 Front-End
 - [🛠 Skill Spec]()
 - [📁 디렉토리 구조]()
-- [📜 API document]()
 - [🔎 핵심 기능]()
 - [🎇 트러블 슈팅]()
 
@@ -56,10 +55,10 @@
 
 ### 📚 Ground Rule
 
-- [Team Rule]()
+- [Team Rule](https://github.com/Junior-team/edube-document/wiki/%F0%9F%93%95-Team-Rule)
 
-- [GitHub Rule]()
+- [GitHub Rule](https://github.com/Junior-team/edube-document/wiki/%F0%9F%98%BAGithub-Rule)
 
-- [Commit Convention]()
+- [Commit Convention](https://github.com/Junior-team/edube-document/wiki/%E2%9C%8B-Commit-Convention)
 
 - [Coding Convention]()
