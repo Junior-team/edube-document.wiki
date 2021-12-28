@@ -66,6 +66,7 @@
    <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-15)">주간 회의(21.12.15)</a></li>
    <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%9E%84%EC%8B%9C-%ED%9A%8C%EC%9D%98(2021-12-18)">임시 회의(21.12.18)</a></li>
    <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-21)">주간 회의(21.12.21)</a></li>
+   <li><a href="https://github.com/Junior-team/edube-document/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98(2021-12-28)">주간 회의(21.12.28)</a></li>
   </div>
 </details>
 
